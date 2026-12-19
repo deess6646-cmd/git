@@ -1,3 +1,2 @@
 Welcome to git
-Hi all
-Have a nice learning 
+Hi all 
